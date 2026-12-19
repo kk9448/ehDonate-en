@@ -1,17 +1,21 @@
-# First deposit
+# First Deposit of $20 (140 RMB) Tutorial
 
-[Donation guide](README.md) · [Donor benefits](donor-benefits.md) · [Downloads](app-downloads.md)
+First, [sign up for Binance](https://www.bsmkweb.net/join?ref=R1SE0A44). You can use the website or a browser.  
 
-The [new user checklist](binance-new-user.md) uses a $20 deposit target, roughly CNY 140 in the original guide. The screenshots use CNY 150. Check the current quote and which deposit methods qualify.
+After registering, open account management in the upper left and switch to Pro at the bottom.
 
-After [registration](https://www.bsmkweb.net/join?ref=R1SE0A44) (referral link) and verification, open your profile and switch to Pro.
+<img src="media/first-deposit-1.png" width="400px">
 
-<img src="media/first-deposit-1.png" alt="Switch to Pro" width="400">
+On the Trade tab, select C2C.
 
-Choose **Trade → P2P** (C2C in the screenshot).
+<img src="media/first-deposit-2.jpeg" width="400px">
 
-<img src="media/first-deposit-2.jpeg" alt="P2P tab" width="400">
+You can now buy USDT with a bank card, WeChat or Alipay.  
+Select Express and enter 150.
 
-Choose **Express**, select USDT, enter the CNY amount and review the available payment methods. Follow the payment instructions inside the order and check your balance after completion.
+<img src="media/first-deposit-3.jpeg" width="400px">
 
-<img src="media/first-deposit-3.jpeg" alt="Express order form" width="400">
+All cryptocurrencies are traded using the US dollar stablecoin USDT (1:1 with the US dollar, **1 USDT is equivalent to 1 US dollar**).
+Once you register and verify your identity, you can buy USDT with a bank card, Alipay or WeChat.
+
+Enter the purchase amount of 150, select CNY, click Buy and follow the platform's instructions. The platform acts as guarantor. Just transfer the purchase amount to the account specified by the seller.

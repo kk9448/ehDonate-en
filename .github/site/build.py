@@ -21,18 +21,18 @@ output.mkdir(parents=True, exist_ok=False)
 revision = subprocess.check_output(["git", "-C", str(source), "rev-parse", "HEAD"], text=True).strip()
 repo_url = 'https://github.com/kk9448/ehDonate-en'
 pages = {
-    'README.md': ('index.html', 'Donation guide'),
-    'donor-benefits.md': ('donor-benefits.html', 'Donor benefits'),
-    'us-stocks.md': ('us-stocks.html', 'US stocks on Binance'),
-    'app-downloads.md': ('app-downloads.html', 'App downloads'),
-    'proxy-donation.md': ('proxy-donation.html', 'Donation assistance'),
-    'binance-promotion.md': ('binance-promotion.html', 'December promotion'),
-    'binance-android.md': ('binance-android.html', 'Binance for Android'),
-    'binance-ios.md': ('binance-ios.html', 'Binance for iPhone'),
-    'binance-new-user.md': ('binance-new-user.html', 'New user rewards'),
-    'futures-tutorial.md': ('futures-tutorial.html', 'First futures trade'),
-    'spot-trading.md': ('spot-trading.html', 'Spot trading volume'),
-    'first-deposit.md': ('first-deposit.html', 'First deposit'),
+    'README.md': ('index.html', 'EH Donation Guide'),
+    'donor-benefits.md': ('donor-benefits.html', 'Special Benefits for E-Hentai Donors'),
+    'us-stocks.md': ('us-stocks.html', 'Buying US Stocks on Binance'),
+    'app-downloads.md': ('app-downloads.html', 'Ehv and Binance App Downloads'),
+    'proxy-donation.md': ('proxy-donation.html', 'Donations on Your Behalf'),
+    'binance-promotion.md': ('binance-promotion.html', 'Binance Promotion Guide'),
+    'binance-android.md': ('binance-android.html', 'Downloading Binance on Android'),
+    'binance-ios.md': ('binance-ios.html', 'Downloading Binance on iPhone'),
+    'binance-new-user.md': ('binance-new-user.html', 'Binance Account Opening Rewards'),
+    'futures-tutorial.md': ('futures-tutorial.html', 'Futures Trading Tutorial'),
+    'spot-trading.md': ('spot-trading.html', 'How to Complete $100 in Spot Trades'),
+    'first-deposit.md': ('first-deposit.html', 'First Deposit of $20'),
 }
 documents = sorted(p.relative_to(source).as_posix() for p in source.rglob("*.md")
                    if not any(part.startswith(".") for part in p.relative_to(source).parts))
@@ -50,21 +50,20 @@ markdown = mistune.create_markdown(escape=False, plugins=['url', 'table', 'strik
 style = (Path(__file__).parent / 'theme.css').read_text(encoding='utf-8')
 shutil.copyfile(Path(__file__).parent / 'favicon.png', output / 'favicon.png')
 navigation = [
-    ('Donations', [
-        ('index.html', '⌂', 'Donation guide'),
-        ('donor-benefits.html', '☆', 'Donor benefits'),
-        ('proxy-donation.html', '◇', 'Donation assistance'),
+    ('Donations and Services', [
+        ('index.html', '⌂', 'EH Donation Guide'),
+        ('donor-benefits.html', '☆', 'Special Benefits for E-Hentai Donors'),
+        ('proxy-donation.html', '◇', 'Donations on Your Behalf'),
+        ('binance-promotion.html', '▤', 'Binance Promotion Guide'),
+        ('us-stocks.html', '▥', 'Buying US Stocks on Binance'),
+        ('app-downloads.html', '⇩', 'Ehv and Binance App Downloads'),
     ]),
-    ('Apps and trading', [
-        ('app-downloads.html', '⇩', 'App downloads'),
-        ('binance-android.html', '▣', 'Binance for Android'),
-        ('binance-ios.html', '◉', 'Binance for iPhone'),
-        ('us-stocks.html', '▥', 'US stocks on Binance'),
-        ('binance-promotion.html', '▤', 'December promotion'),
-        ('binance-new-user.html', '+', 'New user rewards'),
-        ('first-deposit.html', '↓', 'First deposit'),
-        ('spot-trading.html', '↔', 'Spot trading volume'),
-        ('futures-tutorial.html', '⇄', 'First futures trade'),
+    ('More Tutorials', [
+        ('binance-android.html', '▣', 'Downloading Binance on Android'),
+        ('binance-ios.html', '◉', 'Downloading Binance on iPhone'),
+        ('first-deposit.html', '↓', 'First Deposit of $20'),
+        ('spot-trading.html', '↔', 'How to Complete $100 in Spot Trades'),
+        ('futures-tutorial.html', '⇄', 'Futures Trading Tutorial'),
     ]),
 ]
 published = {v[0] for v in pages.values()}
@@ -121,7 +120,7 @@ def slug(label):
 for current, (filename, label) in pages.items():
     body = BeautifulSoup(markdown((source / current).read_text(encoding="utf-8")), 'html.parser')
     first = body.find('h1')
-    if first is None or not first.get_text(strip=True):
+    if first is None or not first.get_text(strip=True) or current == 'app-downloads.md':
         heading = body.new_tag('h1')
         heading.string = label
         if first is not None and not first.get_text(strip=True):

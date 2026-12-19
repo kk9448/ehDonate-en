@@ -1,20 +1,44 @@
-# App downloads
+## Table of Contents
 
-[Donation guide](README.md) · [Donor benefits](donor-benefits.md) · [Downloads](app-downloads.md)
+*  [EH Donation Guide](README.md)
 
-## EhViewer releases
+*  [Special Benefits for E-Hentai Donors](donor-benefits.md)
 
-EhViewer is an unofficial E-Hentai client. Hippo released version 0.3.1 in December 2014 and maintained the project through version 1.7.3 in 2019. Other developers took over in 2020. Each fork now has its own release history.
+*  [Guide to Buying US Stocks on Binance](us-stocks.md)
 
-- [xiaojieonly](https://github.com/xiaojieonly/Ehviewer_CN_SXJ/releases)
-- [NekoInverter](https://github.com/EhViewer-NekoInverter/EhViewer/releases)
-- [FooIbar](https://github.com/FooIbar/EhViewer/releases)
+*  [Download the Latest Version of Ehv](app-downloads.md)  
 
-Thanks to Hippo and everyone who has kept EhViewer running.
+*  [Donations on Your Behalf](proxy-donation.md)
 
-## Binance installation
 
-Choose your platform for installation instructions.
+Download the Binance App
+------------
 
-- [Android](binance-android.md)
-- [iPhone](binance-ios.md)
+Binance app download link for Android  
+https://download-1306379396.file.myqcloud.com/pack/BNApp_F0000526.apk
+
+How to download the Binance app on Android  
+https://github.com/kk9448/ehDonate-en/blob/main/binance-android.md
+
+How to download the Binance app on iPhone  
+https://github.com/kk9448/ehDonate-en/blob/main/binance-ios.md
+
+Download Different Versions of Ehv
+------------
+
+**Ehviewer-xiaojieonly version**  
+https://github.com/xiaojieonly/Ehviewer_CN_SXJ/releases
+
+**ENekoInverter version**  
+https://github.com/EhViewer-NekoInverter/EhViewer/releases
+
+**FooIbar version**  
+https://github.com/FooIbar/EhViewer/releases
+
+# A Brief History of Ehv
+
+Ehviewer is an **unofficial** client for E-Hentai. In December 2014, the brilliant developer Hippo created the first version, Ehv 0.3.1. You could call it the beginning of an era. This ushered in the Ehv Hippo era, 2014–2019 (Ver0.3.1 - Ver1.7.3). At the end of 2019, for various reasons, Hippo temporarily stopped maintaining Ehv.
+
+In 2020, several talented developers took over maintenance of Ehv. Ehv subsequently split into several main forks (maintained by different developers). Each version has its own features. Choose whichever you like to download.
+
+**Once again, here's to Hippo and to all the developers quietly maintaining Ehv behind the scenes!**

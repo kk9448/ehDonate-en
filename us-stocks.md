@@ -1,15 +1,36 @@
-# US stocks on Binance
+# Guide to Buying US Stocks on Binance (Using NVIDIA as an Example)
 
-[Donation guide](README.md) · [Donor benefits](donor-benefits.md) · [Downloads](app-downloads.md)
+## Table of Contents
 
-## Finding NVIDIA by ticker
+*  [EH Donation Guide](README.md)
 
-The original example uses a [Binance account](https://www.bsmkweb.net/join?ref=R1SE0A44) (referral link). It describes a $5 minimum for some products. Check the product description, eligibility and current minimum in your account.
+*  [Special Benefits for E-Hentai Donors](donor-benefits.md)
 
-Open **Trade** at the bottom of the app and choose **Stocks** at the top.
+*  [Guide to Buying US Stocks from Mainland China](us-stocks.md)
 
-<img src="media/us-stocks-1.PNG" alt="Stocks tab under Trade" width="400">
+*  [Download the Latest Version of Ehv](app-downloads.md)  
 
-Search for **NVDA** to find NVIDIA. Review the instrument details to understand what you would own before placing an order.
+*  [Donations on Your Behalf](proxy-donation.md)
 
-<img src="media/us-stocks-2.PNG" alt="NVIDIA search results" width="400">
+Just sign up for a Binance account and start buying US stocks right away
+------------
+[Binance registration link](https://www.bsmkweb.net/join?ref=R1SE0A44) 
+
+Trading US stocks from mainland China has always been quite difficult.
+
+Many people want to buy **US stocks**, but the complicated process of opening an overseas account and the high barriers to entry keep putting them off.
+
+Now all you need to do is sign up for a [Binance account](https://www.bsmkweb.net/join?ref=R1SE0A44) to buy and sell US-listed stocks and ETFs directly.
+
+You can start investing with as little as $5. Without the hassle of exchanging currencies and transferring money back and forth, you can experience the appeal of US stocks at low cost in the familiar Binance interface.
+
+As shown below, select Trade in the tabs at the bottom, then Stocks at the top.
+
+<img src="media/us-stocks-1.PNG" width="400px">
+
+If you have a particular stock in mind, just search for it. To buy NVIDIA, simply enter NVDA.
+ 
+<img src="media/us-stocks-2.PNG" width="400px">
+
+
+

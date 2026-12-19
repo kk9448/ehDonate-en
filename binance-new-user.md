@@ -1,13 +1,29 @@
-# New user rewards
+# Binance Account Opening Rewards
 
-[Donation guide](README.md) · [Donor benefits](donor-benefits.md) · [Downloads](app-downloads.md)
+## Table of Contents
 
-The original guide describes rewards of $10–20 credited within 14 business days. Check your own campaign page for the actual tasks, deadlines and reward terms. Separate offers may have different requirements.
+*  [EH Donation Guide](README.md)
 
-1. [Make a first deposit of $20](first-deposit.md).
-2. [Reach $100 in spot trading volume](spot-trading.md).
-3. Reach $100 in bStock trading volume.
-4. [Complete a first futures trade](futures-tutorial.md).
-5. Reach $200 in futures trading volume.
+*  [Special Benefits for E-Hentai Donors](donor-benefits.md)
 
-See also the [December Bronze Star offer](binance-promotion.md).
+*  [Guide to Buying US Stocks on Binance](us-stocks.md)
+
+*  [Download the Latest Version of Ehv](app-downloads.md)  
+
+*  [Donations on Your Behalf](proxy-donation.md)
+
+
+New users get an account opening reward after completing the new user tasks.
+Generally, as long as you complete the new user tasks, you'll get a random reward of $10–20.
+The reward will be credited to your account within 14 business days of completing the tasks.
+
+### Task One
+[First deposit of $20 (140 RMB)](first-deposit.md)
+### Task Two
+Complete $100 in spot trades
+### Task 3
+Complete $100 in bStock trades
+### Task 4
+[Complete your first futures trade](futures-tutorial.md)
+### Task 5
+Complete $200 in futures trades

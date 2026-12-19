@@ -1,9 +1,22 @@
-# Binance for Android
+# Downloading the Binance App on Android
 
-[Donation guide](README.md) · [Donor benefits](donor-benefits.md) · [Downloads](app-downloads.md)
+# Table of Contents
 
-Search Google Play for **Binance** and check the publisher. Alternatively, open the Binance website and select the download icon in the top right, then **More download options**.
+*  [EH Donation Guide](README.md)
 
-<img src="media/binance-android-1.jpeg" alt="Download menu on the website" width="400">
+*  [Special Benefits for E-Hentai Donors](donor-benefits.md)
 
-The original guide also lists **download@binance.com** as an address for requesting a download link. Verify the source before installing an APK.
+*  [Guide to Buying US Stocks from Mainland China](us-stocks.md)
+
+*  [Download the Latest Version of Ehv](app-downloads.md)  
+
+*  [Donations on Your Behalf](proxy-donation.md)
+
+Option one: Search for Binance in the Play Store and download it.
+
+Option two: On the website, click the download icon in the upper right, then click More Download Options.
+
+Option three: Send any character to download@binance.com to receive the latest download link by email.
+
+
+![app_donload](media/binance-android-1.jpeg)

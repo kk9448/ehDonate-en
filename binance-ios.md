@@ -1,33 +1,59 @@
-# Binance for iPhone
+# Downloading the Binance App on iPhone
 
-[Donation guide](README.md) · [Donor benefits](donor-benefits.md) · [Downloads](app-downloads.md)
+# Table of Contents
 
-The original screenshots show a Taiwan App Store account. Availability depends on your region. Use your own account and accurate registration details.
+*  [EH Donation Guide](README.md)
 
-## Set up your Apple Account
+*  [Special Benefits for E-Hentai Donors](donor-benefits.md)
 
-If you need an account, open [Apple’s registration page](https://appleid.apple.com/account). On mobile, expand the menu in the upper right and choose **Create Your Apple Account**. Select your region, enter an unused email address and verify your email and phone number.
+*  [Guide to Buying US Stocks from Mainland China](us-stocks.md)
 
-<img src="media/binance-ios-4.jpeg" alt="Account creation menu" width="400">
+*  [Download the Latest Version of Ehv](app-downloads.md)  
 
-<img src="media/binance-ios-5.jpeg" alt="Region selection" width="400">
+*  [Donations on Your Behalf](proxy-donation.md)
 
-## Install the app
+Since the Binance app isn't listed in Apple's mainland China App Store, you need an overseas Apple ID. Here's how to get one: 1. Register a new overseas Apple ID yourself. There's a tutorial below. 2. If you don't know how to register, you can also search for “苹果i” on Taobao and buy an overseas account (a US Apple ID won't work. I recommend a Taiwan Apple ID). Once you have an overseas account, you're ready to install the app. See “Sign in with the new Apple ID to download” for details.  
 
-Tap your profile picture in the App Store. If you need to switch accounts, scroll down, sign out of the store and sign in with your own account.
+<img src="media/binance-ios-1.jpeg" width="333px">  
 
-<img src="media/binance-ios-6.png" alt="App Store profile" width="400">
+<img src="media/binance-ios-2.jpeg" width="333px">
 
-<img src="media/binance-ios-7.jpeg" alt="Sign out of the store" width="400">
+Steps to register an overseas Apple ID yourself
 
-<img src="media/binance-ios-8.jpeg" alt="Sign in to the store" width="400">
+1. Register on Apple's official website at https://appleid.apple.com/account . When you open it on your phone, the button to create an Apple ID is a bit hidden. Tap the little arrow in the upper right to see “Create Your Apple ID.”  
+2. Country or region: Select Taiwan. In my experience Taiwan is the most reliable, and I can understand the language too.  
+3. Email address and phone number
+      a. Email: You can't reuse an email address that has already been used to register an Apple ID.
+         Enter one you haven't used before.  
+      b. Phone number: Enter a number that can receive verification codes. You can use a mainland
+         Chinese phone number. You can also reuse a number previously used to register an Apple ID.  
+4. Then just follow the steps to verify your email address and phone number.
 
-Search for **Binance** and tap **Get**. Review any terms and complete the billing form if prompted. Choose **None** for payment if available.
+<img src="media/binance-ios-3.jpeg" width="333px">
 
-<img src="media/binance-ios-9.png" alt="App Store search" width="400">
+<img src="media/binance-ios-4.jpeg" width="333px">
 
-<img src="media/binance-ios-10.png" alt="Terms of service" width="400">
+<img src="media/binance-ios-5.jpeg" width="333px">
 
-<img src="media/binance-ios-11.png" alt="Billing details" width="400">
+Sign in with the new Apple ID to download
 
-Open the app, select **Sign up / Log in**, verify your email or phone and set up a passkey. The original guide mentions a $5 referral offer with code **R1SE0A44**. Check the terms with [@carbon_x](https://t.me/carbon_x).
+1.Open the App Store, tap the profile icon in the upper right, scroll all the way down and tap “Sign Out.”  
+2.Tap the same profile icon and, after signing out, sign in with the overseas Apple ID.  
+3.Now you can search for Binance and tap Get.
+
+<img src="media/binance-ios-6.png" width="333px">
+
+<img src="media/binance-ios-7.jpeg" width="333px">
+
+<img src="media/binance-ios-8.jpeg" width="333px">
+
+<img src="media/binance-ios-9.png" width="333px">
+
+1. After tapping “Get” for the Binance app, you may need to agree to the terms and fill in a payment method. Just select None for the payment method. Fill in whatever you like for the other information. Even random numbers will do.
+
+<img src="media/binance-ios-10.png" width="333px">
+
+<img src="media/binance-ios-11.png" width="333px">
+
+Step three: Register for Binance. After downloading, open the Binance app, choose the experienced crypto user option, go to the app's home page and tap “Sign Up / Log In” – enter your Chinese phone number/email directly – enter the referral code **R1SE0A44** to **get $5 for free and the highest cashback rate for life** – enter the verification code – enable a passkey (that's facial verification). After verification, please **message @carbon_x privately on Telegram to claim your $5**.
+

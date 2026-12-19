@@ -1,19 +1,39 @@
-# First futures trade
+# Futures Trading Tutorial
 
-[Donation guide](README.md) · [Donor benefits](donor-benefits.md) · [Downloads](app-downloads.md)
+## Table of Contents
 
-The following screenshots document the author’s campaign example. Leveraged positions can lose money even if closed immediately. The standalone guide mentions an $8 reward from [@carbon_x](https://t.me/carbon_x). Confirm which [offer](binance-promotion.md) applies before participating.
+*  [EH Donation Guide](README.md)
 
-The author transferred 10 USDT from Spot to the USDⓈ-M Futures wallet.
+*  [Special Benefits for E-Hentai Donors](donor-benefits.md)
 
-<img src="media/futures-tutorial-1.jpeg" alt="Transfer between wallets" width="400">
+*  [Guide to Buying US Stocks on Binance](us-stocks.md)
 
-<img src="media/futures-tutorial-2.jpeg" alt="Futures wallet selection" width="400">
+*  [Download the Latest Version of Ehv](app-downloads.md)  
 
-The example shows a BNBUSDT perpetual contract at 10× leverage with a market order. The guide specifies a value above 6 and shows 55 in the order field. The two order buttons open a long or short position.
+*  [Donations on Your Behalf](proxy-donation.md)
 
-<img src="media/futures-tutorial-3.jpeg" alt="BNBUSDT order settings" width="400">
 
-The author then used the one-click close control and checked that the position was closed.
+New user task tutorial
+Complete your first futures trade
 
-<img src="media/futures-tutorial-4.jpeg" alt="Closing a position" width="400">
+Once you've finished, please message @carbon_x privately on Telegram to claim $8.
+
+1. Transfer 10 USDT from your Spot account to your USDⓈ-M Futures account.
+
+
+<img src="media/futures-tutorial-1.jpeg" width="400px">
+
+<img src="media/futures-tutorial-2.jpeg" width="400px">
+
+
+2. As shown below, select the BNBUSDT perpetual contract, set leverage to 10× and choose Market. 
+
+Enter any value > 6. The screenshot shows 55. Click Buy/Long or Sell/Short.
+
+<img src="media/futures-tutorial-3.jpeg" width="400px">
+
+
+3. Once you've opened the position, immediately close it with one click.
+
+<img src="media/futures-tutorial-4.jpeg" width="400px">
+

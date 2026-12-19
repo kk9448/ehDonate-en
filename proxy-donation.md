@@ -1,10 +1,30 @@
-# Donation assistance
 
-[Donation guide](README.md) · [Donor benefits](donor-benefits.md) · [Downloads](app-downloads.md)
 
-The author recommends donating directly when possible. The Chinese guide lists two alternatives. Confirm availability and pricing before paying.
+# Donations on Your Behalf
 
-- **Assisted donation (CNY 200)** — Send the author the public BCH donation address from your E-Hentai account. The author sends BCH to that address. Check your balance and apply the donation yourself.
-- **Referral credit (about CNY 125)** — The author offers 3 USDT to new users who [register by referral](https://www.bsmkweb.net/join?ref=R1SE0A44) with code **R1SE0A44** and provide their Binance UID. The example assumes you supply the remaining $17 plus any fees.
+## Table of Contents
 
-Join the [Telegram group](https://t.me/carbon_research) and message [@carbon_x](https://t.me/carbon_x). If messaging is restricted, check [@SpamBot](https://t.me/SpamBot). The author estimates 24 hours for processing. Never send passwords or verification codes.
+*  [EH Donation Guide](README.md)
+
+*  [Special Benefits for E-Hentai Donors](donor-benefits.md)
+
+*  [Guide to Buying US Stocks on Binance](us-stocks.md)
+
+*  [Download the Latest Version of Ehv](app-downloads.md)  
+
+*  [Donations on Your Behalf](proxy-donation.md)
+
+
+
+Bronze Star 200 RMB (donating yourself costs about 150 RMB)</br>
+I recommend doing it yourself. If you really find depositing and withdrawing funds too much trouble, you can have me donate on your behalf.
+2 ways
+1) 200 RMB. Send me your own E-Hentai BCH address from the first step of the tutorial. I'll transfer BCH to your E-Hentai account. 
+2) About 125 RMB. Sign up for Binance using my [referral link](https://www.bsmkweb.net/join?ref=R1SE0A44) or enter the referral code R1SE0A44 manually. Send me your Binance UID and I'll transfer 3 USDT to your account. Just deposit another $17 yourself to complete the donation.
+
+I recommend doing it yourself.
+
+1) Join the Telegram group https://t.me/carbon_research  
+2) Send a private message to @carbon_x  
+3) If you find you can't send private messages, contact @Spambot to have your global restriction lifted.  
+4) Under normal circumstances, the donation will be completed within 24 hours. If you have questions, ask in the Telegram group https://t.me/carbon_research
