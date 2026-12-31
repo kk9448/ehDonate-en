@@ -1,6 +1,6 @@
 # First Deposit of $20 (140 RMB) Tutorial
 
-First, [sign up for Binance](https://www.bsmkweb.net/join?ref=R1SE0A44). You can use the website or a browser.  
+First, [sign up for Binance](https://www.binance.com/join?ref=R1SE0A44). You can use the website or a browser.  
 
 After registering, open account management in the upper left and switch to Pro at the bottom.
 

@@ -20,7 +20,7 @@ Bronze Star 200 RMB (donating yourself costs about 150 RMB)</br>
 I recommend doing it yourself. If you really find depositing and withdrawing funds too much trouble, you can have me donate on your behalf.
 2 ways
 1) 200 RMB. Send me your own E-Hentai BCH address from the first step of the tutorial. I'll transfer BCH to your E-Hentai account. 
-2) About 125 RMB. Sign up for Binance using my [referral link](https://www.bsmkweb.net/join?ref=R1SE0A44) or enter the referral code R1SE0A44 manually. Send me your Binance UID and I'll transfer 3 USDT to your account. Just deposit another $17 yourself to complete the donation.
+2) About 125 RMB. Sign up for Binance using my [referral link](https://www.binance.com/join?ref=R1SE0A44) or enter the referral code R1SE0A44 manually. Send me your Binance UID and I'll transfer 3 USDT to your account. Just deposit another $17 yourself to complete the donation.
 
 I recommend doing it yourself.
 

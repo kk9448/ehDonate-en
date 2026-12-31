@@ -19,7 +19,7 @@ You need 2 accounts, an E-Hentai account and a Binance account.
 1. Your own E-Hentai account. If you don't have one, please sign up.  
 [E-Hentai registration link](https://forums.e-hentai.org/index.php?act=Reg&CODE=00)
 2. Your own Binance account. If you don't have one, please sign up (referral code R1SE0A44).  
-[Binance registration link](https://www.bsmkweb.net/join?ref=R1SE0A44)  
+[Binance registration link](https://www.binance.com/join?ref=R1SE0A44)  
 
 ## 1.1 Cost of Donating
 
@@ -31,12 +31,12 @@ The size of the rewards also varies from one promotion to the next.
 Personally, I think the December promotion is worth joining.  
 
 December 2026 promotion: Get an E-Hentai Bronze Star for free  
-If you've never had a Binance account, [sign up for Binance](https://www.bsmkweb.net/join?ref=R1SE0A44) in December  
+If you've never had a Binance account, [sign up for Binance](https://www.binance.com/join?ref=R1SE0A44) in December  
 (or enter the Binance referral code R1SE0A44 manually) to get an E-Hentai Bronze Star for free.  
    
 For details, see the [Binance Promotion Guide](binance-promotion.md).
 
-1. Donating yourself costs about 150 RMB. New users can [sign up for Binance](https://www.bsmkweb.net/join?ref=R1SE0A44) (Binance referral code R1SE0A44).
+1. Donating yourself costs about 150 RMB. New users can [sign up for Binance](https://www.binance.com/join?ref=R1SE0A44) (Binance referral code R1SE0A44).
 2. If you find it too much trouble, I can donate on your behalf. A Bronze Star costs 200 RMB.  
 [Donations on Your Behalf](proxy-donation.md)
 
@@ -86,7 +86,7 @@ This is our BCH wallet address. Copy it (please turn off automatic translation, 
 
 **My personal recommendation**
 
-**Binance**: [Binance registration link](https://www.bsmkweb.net/join?ref=R1SE0A44)  
+**Binance**: [Binance registration link](https://www.binance.com/join?ref=R1SE0A44)  
 
 Binance is the world's largest digital asset trading platform. You can trade **US stocks** and **cryptocurrencies** without exchanging your money for US dollars.
 
@@ -104,7 +104,7 @@ Binance app download link
 
 ## 5.1 Mobile Tutorial (Web Tutorial Below)
 
-First, [sign up for Binance](https://www.bsmkweb.net/join?ref=R1SE0A44). You can use the website or a browser.  
+First, [sign up for Binance](https://www.binance.com/join?ref=R1SE0A44). You can use the website or a browser.  
 
 After registering, open account management in the upper left and switch to Pro at the bottom.
 
